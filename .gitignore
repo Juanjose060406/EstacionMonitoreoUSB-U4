@@ -1,0 +1,20 @@
+# Visual Studio / C++ / MASM build artifacts
+.vs/
+Debug/
+Release/
+x64/
+Win32/
+*.user
+*.suo
+*.sln.docstates
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.tlog
+*.log
+*.idb
+*.lastbuildstate
+ipch/
+*.opendb
+*.VC.db
